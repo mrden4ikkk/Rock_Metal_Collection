@@ -9,6 +9,8 @@ pip install openpyxl
 
 pip install mutagen yt-dlp openpyxl
 
+python -m pip install -U yt-dlp
+
 python download_rock_ubuntu.py
 
 ____________________________________________
