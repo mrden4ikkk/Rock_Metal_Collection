@@ -7,6 +7,8 @@ source venv/bin/activate
 
 pip install openpyxl
 
+pip install mutagen yt-dlp openpyxl
+
 python download_rock_ubuntu.py
 
 ____________________________________________
