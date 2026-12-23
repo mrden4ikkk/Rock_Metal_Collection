@@ -8,3 +8,9 @@ source venv/bin/activate
 pip install openpyxl
 
 python download_rock_ubuntu.py
+
+____________________________________________
+
+cd ~/RockDownloader
+source venv/bin/activate
+python download_rock_ubuntu.py
